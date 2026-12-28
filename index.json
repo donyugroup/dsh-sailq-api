@@ -1,0 +1,60 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "SailQ 插件",
+    "en": "SailQ Plugins"
+  },
+  "description": {
+    "zh": "SailQ 为 DeepSeek Harness 发布的插件。",
+    "en": "DeepSeek Harness plugins published by SailQ."
+  },
+  "metadata": {
+    "categories": {
+      "model": {
+        "title": {
+          "zh": "模型服务",
+          "en": "Model providers"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-sailq-api",
+      "title": "SailQ API",
+      "description": {
+        "zh": "登录 SailQ，自动发现节点，在已开通的节点查看余额与模型价格，创建或选择 API Key。",
+        "en": "Create or select API keys and view balances and model prices across your active nodes with one SailQ sign-in."
+      },
+      "author": "SailQ",
+      "repository": {
+        "url": "https://github.com/donyugroup/dsh-sailq-api"
+      },
+      "homepage": "https://github.com/donyugroup/dsh-sailq-api#readme",
+      "icon": "https://raw.githubusercontent.com/donyugroup/dsh-sailq-api/bee5c3c7bf885e21edb2b046bbd906a9e7c7df1f/icon.png",
+      "keywords": [
+        "dsh-plugin",
+        "deepseek-harness",
+        "sailq",
+        "llm"
+      ],
+      "metadata": {
+        "category": "model"
+      },
+      "versions": [
+        {
+          "version": "0.6.0",
+          "publishTimestamp": 1798452749,
+          "engines": {
+            "dsh": ">=0.4.0-rc.1 <0.5.0"
+          },
+          "source": {
+            "type": "git",
+            "url": "https://github.com/donyugroup/dsh-sailq-api",
+            "commit": "bee5c3c7bf885e21edb2b046bbd906a9e7c7df1f"
+          }
+        }
+      ]
+    }
+  ]
+}
