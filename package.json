@@ -1,0 +1,58 @@
+{
+  "name": "dsh-sailq-api",
+  "version": "0.6.0",
+  "description": "Connect DeepSeek Harness to SailQ, create or select API keys and compare regional model prices.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./client": "./src/client.js",
+    "./assets/icon.png": "./icon.png",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "src/",
+    "cordis.patch.yml",
+    "icon.png",
+    "docs/*.png",
+    "locale/*.json"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "sailq",
+    "llm"
+  ],
+  "author": "SailQ",
+  "repository": "github:donyugroup/dsh-sailq-api",
+  "homepage": "https://github.com/donyugroup/dsh-sailq-api#readme",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": ">=0.4.0-rc.1 <0.5.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ],
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:dsh": "node test/dsh-smoke.js",
+    "test:web": "node test/dsh-smoke.js --web"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  },
+  "icon": "./icon.png"
+}

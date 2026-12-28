@@ -1,0 +1,12 @@
+node_modules/
+*.tgz
+.env
+.env.*
+.DS_Store
+.credentials.yaml
+.credentials.yml
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx

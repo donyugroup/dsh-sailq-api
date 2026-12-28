@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "SailQ API",
+    "description": "登录 SailQ，自动发现节点，在已开通的节点查看余额与模型价格，创建或选择 API Key。"
+  }
+}
